@@ -5,7 +5,7 @@
     <link>https://samsaam26.github.io/mdr-feed/sc_d2_feed.xml</link>
     <description>End-of-day SC D2 scan signals</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:15:45 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:15:46 -0000</lastBuildDate>
     <item>
       <title>SKIL | D2 | 2026-12-16</title>
       <link>https://finance.yahoo.com/quote/SKIL</link>
@@ -33,7 +33,11 @@ PDR     : 0.60</description>
       
       
       
+      
+      
       <title>CNEY | D3+ | 2026-12-15</title>
+      
+      
       
       
       
@@ -43,7 +47,11 @@ PDR     : 0.60</description>
       
       
       
+      
+      
       <guid isPermaLink="false">CNEY_D3+_2026-12-15</guid>
+      
+      
       
       
       
@@ -57,12 +65,18 @@ PDR     : 0.98</description>
       
       
       
+      
+      
       <pubDate>Mon, 14 Dec 2026 23:00:00 -0000</pubDate>
       
       
+      
+    
     
     
     </item>
+    
+    
     
     
     
@@ -72,7 +86,11 @@ PDR     : 0.98</description>
       
       
       
+      
+      
       <title>ESYN | Big D2 | 2026-12-15</title>
+      
+      
       
       
       
@@ -82,7 +100,11 @@ PDR     : 0.98</description>
       
       
       
+      
+      
       <guid isPermaLink="false">ESYN_Big D2_2026-12-15</guid>
+      
+      
       
       
       
@@ -96,12 +118,18 @@ PDR     : 3.81</description>
       
       
       
+      
+      
       <pubDate>Mon, 14 Dec 2026 23:00:00 -0000</pubDate>
       
       
+      
+    
     
     
     </item>
+    
+    
     
     
     
@@ -111,7 +139,11 @@ PDR     : 3.81</description>
       
       
       
+      
+      
       <title>ESYN | Big D2+ | 2026-12-15</title>
+      
+      
       
       
       
@@ -121,7 +153,11 @@ PDR     : 3.81</description>
       
       
       
+      
+      
       <guid isPermaLink="false">ESYN_Big D2+_2026-12-15</guid>
+      
+      
       
       
       
@@ -135,9 +171,13 @@ PDR     : 3.81</description>
       
       
       
+      
+      
       <pubDate>Mon, 14 Dec 2026 23:00:00 -0000</pubDate>
       
       
+      
+    
     
     
     </item>
@@ -145,7 +185,11 @@ PDR     : 3.81</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -167,6 +211,8 @@ PDR     : 3.81</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/YSXT</link>
       
       
@@ -178,7 +224,11 @@ PDR     : 3.81</description>
       
       
       
+      
+      
       <guid isPermaLink="false">YSXT_Big D2_2026-12-11</guid>
+      
+      
       
       
       
@@ -204,18 +254,24 @@ PDR     : 4.05</description>
       
       
       
+      
+      
       <pubDate>Thu, 10 Dec 2026 23:00:00 -0000</pubDate>
       
       
       
       
       
+      
+    
     
     
     
     
     
     </item>
+    
+    
     
     
     
@@ -237,7 +293,11 @@ PDR     : 4.05</description>
       
       
       
+      
+      
       <title>YSXT | Big D2+ | 2026-12-11</title>
+      
+      
       
       
       
@@ -259,7 +319,11 @@ PDR     : 4.05</description>
       
       
       
+      
+      
       <guid isPermaLink="false">YSXT_Big D2+_2026-12-11</guid>
+      
+      
       
       
       
@@ -285,18 +349,24 @@ PDR     : 4.05</description>
       
       
       
+      
+      
       <pubDate>Thu, 10 Dec 2026 23:00:00 -0000</pubDate>
       
       
       
       
       
+      
+    
     
     
     
     
     
     </item>
+    
+    
     
     
     
@@ -318,7 +388,11 @@ PDR     : 4.05</description>
       
       
       
+      
+      
       <title>CNEY | Big D2 | 2026-12-11</title>
+      
+      
       
       
       
@@ -340,7 +414,11 @@ PDR     : 4.05</description>
       
       
       
+      
+      
       <guid isPermaLink="false">CNEY_Big D2_2026-12-11</guid>
+      
+      
       
       
       
@@ -366,18 +444,24 @@ PDR     : 1.74</description>
       
       
       
+      
+      
       <pubDate>Thu, 10 Dec 2026 23:00:00 -0000</pubDate>
       
       
       
       
       
+      
+    
     
     
     
     
     
     </item>
+    
+    
     
     
     
@@ -399,7 +483,11 @@ PDR     : 1.74</description>
       
       
       
+      
+      
       <title>CNEY | Big D2+ | 2026-12-11</title>
+      
+      
       
       
       
@@ -421,7 +509,11 @@ PDR     : 1.74</description>
       
       
       
+      
+      
       <guid isPermaLink="false">CNEY_Big D2+_2026-12-11</guid>
+      
+      
       
       
       
@@ -447,18 +539,24 @@ PDR     : 1.74</description>
       
       
       
+      
+      
       <pubDate>Thu, 10 Dec 2026 23:00:00 -0000</pubDate>
       
       
       
       
       
+      
+    
     
     
     
     
     
     </item>
+    
+    
     
     
     
@@ -480,7 +578,11 @@ PDR     : 1.74</description>
       
       
       
+      
+      
       <title>TOPP | D3+ | 2026-12-11</title>
+      
+      
       
       
       
@@ -502,7 +604,11 @@ PDR     : 1.74</description>
       
       
       
+      
+      
       <guid isPermaLink="false">TOPP_D3+_2026-12-11</guid>
+      
+      
       
       
       
@@ -528,12 +634,16 @@ PDR     : 0.49</description>
       
       
       
+      
+      
       <pubDate>Thu, 10 Dec 2026 23:00:00 -0000</pubDate>
       
       
       
       
       
+      
+    
     
     
     
@@ -550,7 +660,11 @@ PDR     : 0.49</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -584,6 +698,8 @@ PDR     : 0.49</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/XHG</link>
       
       
@@ -601,7 +717,11 @@ PDR     : 0.49</description>
       
       
       
+      
+      
       <guid isPermaLink="false">XHG_D2_2026-12-10</guid>
+      
+      
       
       
       
@@ -639,6 +759,8 @@ PDR     : 7.33</description>
       
       
       
+      
+      
       <pubDate>Wed, 09 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -648,6 +770,8 @@ PDR     : 7.33</description>
       
       
       
+      
+    
     
     
     
@@ -657,6 +781,8 @@ PDR     : 7.33</description>
     
     
     </item>
+    
+    
     
     
     
@@ -690,7 +816,11 @@ PDR     : 7.33</description>
       
       
       
+      
+      
       <title>FAMI | D3+ | 2026-12-10</title>
+      
+      
       
       
       
@@ -724,7 +854,11 @@ PDR     : 7.33</description>
       
       
       
+      
+      
       <guid isPermaLink="false">FAMI_D3+_2026-12-10</guid>
+      
+      
       
       
       
@@ -762,6 +896,8 @@ PDR     : 1.91</description>
       
       
       
+      
+      
       <pubDate>Wed, 09 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -771,6 +907,8 @@ PDR     : 1.91</description>
       
       
       
+      
+    
     
     
     
@@ -780,6 +918,8 @@ PDR     : 1.91</description>
     
     
     </item>
+    
+    
     
     
     
@@ -813,7 +953,11 @@ PDR     : 1.91</description>
       
       
       
+      
+      
       <title>DTSS | D2 | 2026-12-10</title>
+      
+      
       
       
       
@@ -847,7 +991,11 @@ PDR     : 1.91</description>
       
       
       
+      
+      
       <guid isPermaLink="false">DTSS_D2_2026-12-10</guid>
+      
+      
       
       
       
@@ -885,6 +1033,8 @@ PDR     : 0.70</description>
       
       
       
+      
+      
       <pubDate>Wed, 09 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -894,6 +1044,8 @@ PDR     : 0.70</description>
       
       
       
+      
+    
     
     
     
@@ -919,7 +1071,11 @@ PDR     : 0.70</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -965,6 +1121,8 @@ PDR     : 0.70</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/MYSE</link>
       
       
@@ -988,7 +1146,11 @@ PDR     : 0.70</description>
       
       
       
+      
+      
       <guid isPermaLink="false">MYSE_D2_2026-12-09</guid>
+      
+      
       
       
       
@@ -1038,6 +1200,8 @@ PDR     : 0.94</description>
       
       
       
+      
+      
       <pubDate>Tue, 08 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -1050,6 +1214,8 @@ PDR     : 0.94</description>
       
       
       
+      
+    
     
     
     
@@ -1062,6 +1228,8 @@ PDR     : 0.94</description>
     
     
     </item>
+    
+    
     
     
     
@@ -1107,7 +1275,11 @@ PDR     : 0.94</description>
       
       
       
+      
+      
       <title>MYND | D2 | 2026-12-09</title>
+      
+      
       
       
       
@@ -1153,7 +1325,11 @@ PDR     : 0.94</description>
       
       
       
+      
+      
       <guid isPermaLink="false">MYND_D2_2026-12-09</guid>
+      
+      
       
       
       
@@ -1203,6 +1379,8 @@ PDR     : 2.31</description>
       
       
       
+      
+      
       <pubDate>Tue, 08 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -1215,6 +1393,8 @@ PDR     : 2.31</description>
       
       
       
+      
+    
     
     
     
@@ -1249,7 +1429,11 @@ PDR     : 2.31</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -1307,6 +1491,8 @@ PDR     : 2.31</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/JLHL</link>
       
       
@@ -1336,7 +1522,11 @@ PDR     : 2.31</description>
       
       
       
+      
+      
       <guid isPermaLink="false">JLHL_D2_2026-12-08</guid>
+      
+      
       
       
       
@@ -1398,6 +1588,8 @@ PDR     : 5.75</description>
       
       
       
+      
+      
       <pubDate>Mon, 07 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -1413,6 +1605,8 @@ PDR     : 5.75</description>
       
       
       
+      
+    
     
     
     
@@ -1428,6 +1622,8 @@ PDR     : 5.75</description>
     
     
     </item>
+    
+    
     
     
     
@@ -1485,7 +1681,11 @@ PDR     : 5.75</description>
       
       
       
+      
+      
       <title>CHGA | D2 | 2026-12-08</title>
+      
+      
       
       
       
@@ -1543,7 +1743,11 @@ PDR     : 5.75</description>
       
       
       
+      
+      
       <guid isPermaLink="false">CHGA_D2_2026-12-08</guid>
+      
+      
       
       
       
@@ -1605,6 +1809,8 @@ PDR     : 0.78</description>
       
       
       
+      
+      
       <pubDate>Mon, 07 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -1620,6 +1826,8 @@ PDR     : 0.78</description>
       
       
       
+      
+    
     
     
     
@@ -1663,7 +1871,11 @@ PDR     : 0.78</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -1733,6 +1945,8 @@ PDR     : 0.78</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/FGL</link>
       
       
@@ -1768,7 +1982,11 @@ PDR     : 0.78</description>
       
       
       
+      
+      
       <guid isPermaLink="false">FGL_D3+_2026-12-04</guid>
+      
+      
       
       
       
@@ -1842,6 +2060,8 @@ PDR     : 1.44</description>
       
       
       
+      
+      
       <pubDate>Thu, 03 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -1860,6 +2080,8 @@ PDR     : 1.44</description>
       
       
       
+      
+    
     
     
     
@@ -1912,7 +2134,11 @@ PDR     : 1.44</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -1994,6 +2220,8 @@ PDR     : 1.44</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/CCTG</link>
       
       
@@ -2035,7 +2263,11 @@ PDR     : 1.44</description>
       
       
       
+      
+      
       <guid isPermaLink="false">CCTG_D2_2026-12-03</guid>
+      
+      
       
       
       
@@ -2121,6 +2353,8 @@ PDR     : 8.88</description>
       
       
       
+      
+      
       <pubDate>Wed, 02 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -2142,6 +2376,8 @@ PDR     : 8.88</description>
       
       
       
+      
+    
     
     
     
@@ -2203,7 +2439,11 @@ PDR     : 8.88</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -2297,6 +2537,8 @@ PDR     : 8.88</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/EZGO</link>
       
       
@@ -2344,7 +2586,11 @@ PDR     : 8.88</description>
       
       
       
+      
+      
       <guid isPermaLink="false">EZGO_Big D2_2026-12-02</guid>
+      
+      
       
       
       
@@ -2442,6 +2688,8 @@ PDR     : 3.51</description>
       
       
       
+      
+      
       <pubDate>Tue, 01 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -2466,6 +2714,8 @@ PDR     : 3.51</description>
       
       
       
+      
+    
     
     
     
@@ -2490,6 +2740,8 @@ PDR     : 3.51</description>
     
     
     </item>
+    
+    
     
     
     
@@ -2583,7 +2835,11 @@ PDR     : 3.51</description>
       
       
       
+      
+      
       <title>EZGO | Big D2+ | 2026-12-02</title>
+      
+      
       
       
       
@@ -2677,7 +2933,11 @@ PDR     : 3.51</description>
       
       
       
+      
+      
       <guid isPermaLink="false">EZGO_Big D2+_2026-12-02</guid>
+      
+      
       
       
       
@@ -2775,6 +3035,8 @@ PDR     : 3.51</description>
       
       
       
+      
+      
       <pubDate>Tue, 01 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -2799,6 +3061,8 @@ PDR     : 3.51</description>
       
       
       
+      
+    
     
     
     
@@ -2823,6 +3087,8 @@ PDR     : 3.51</description>
     
     
     </item>
+    
+    
     
     
     
@@ -2916,7 +3182,11 @@ PDR     : 3.51</description>
       
       
       
+      
+      
       <title>JEM | D3+ | 2026-12-02</title>
+      
+      
       
       
       
@@ -3010,7 +3280,11 @@ PDR     : 3.51</description>
       
       
       
+      
+      
       <guid isPermaLink="false">JEM_D3+_2026-12-02</guid>
+      
+      
       
       
       
@@ -3108,6 +3382,8 @@ PDR     : 15.22</description>
       
       
       
+      
+      
       <pubDate>Tue, 01 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -3132,6 +3408,8 @@ PDR     : 15.22</description>
       
       
       
+      
+    
     
     
     
@@ -3156,6 +3434,8 @@ PDR     : 15.22</description>
     
     
     </item>
+    
+    
     
     
     
@@ -3249,7 +3529,11 @@ PDR     : 15.22</description>
       
       
       
+      
+      
       <title>OXBR | D2 | 2026-12-02</title>
+      
+      
       
       
       
@@ -3343,7 +3627,11 @@ PDR     : 15.22</description>
       
       
       
+      
+      
       <guid isPermaLink="false">OXBR_D2_2026-12-02</guid>
+      
+      
       
       
       
@@ -3441,6 +3729,8 @@ PDR     : 0.47</description>
       
       
       
+      
+      
       <pubDate>Tue, 01 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -3465,6 +3755,8 @@ PDR     : 0.47</description>
       
       
       
+      
+    
     
     
     
@@ -3489,6 +3781,8 @@ PDR     : 0.47</description>
     
     
     </item>
+    
+    
     
     
     
@@ -3582,7 +3876,11 @@ PDR     : 0.47</description>
       
       
       
+      
+      
       <title>RETO | D2 | 2026-12-02</title>
+      
+      
       
       
       
@@ -3676,7 +3974,11 @@ PDR     : 0.47</description>
       
       
       
+      
+      
       <guid isPermaLink="false">RETO_D2_2026-12-02</guid>
+      
+      
       
       
       
@@ -3774,6 +4076,8 @@ PDR     : 30.28</description>
       
       
       
+      
+      
       <pubDate>Tue, 01 Dec 2026 23:00:00 -0000</pubDate>
       
       
@@ -3798,6 +4102,8 @@ PDR     : 30.28</description>
       
       
       
+      
+    
     
     
     
@@ -3868,7 +4174,11 @@ PDR     : 30.28</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -3974,6 +4284,8 @@ PDR     : 30.28</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/JEM</link>
       
       
@@ -4027,7 +4339,11 @@ PDR     : 30.28</description>
       
       
       
+      
+      
       <guid isPermaLink="false">JEM_Big D2_2026-12-01</guid>
+      
+      
       
       
       
@@ -4137,6 +4453,8 @@ PDR     : 13.75</description>
       
       
       
+      
+      
       <pubDate>Mon, 30 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -4164,6 +4482,8 @@ PDR     : 13.75</description>
       
       
       
+      
+    
     
     
     
@@ -4191,6 +4511,8 @@ PDR     : 13.75</description>
     
     
     </item>
+    
+    
     
     
     
@@ -4296,7 +4618,11 @@ PDR     : 13.75</description>
       
       
       
+      
+      
       <title>JEM | Big D2+ | 2026-12-01</title>
+      
+      
       
       
       
@@ -4402,7 +4728,11 @@ PDR     : 13.75</description>
       
       
       
+      
+      
       <guid isPermaLink="false">JEM_Big D2+_2026-12-01</guid>
+      
+      
       
       
       
@@ -4512,6 +4842,8 @@ PDR     : 13.75</description>
       
       
       
+      
+      
       <pubDate>Mon, 30 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -4539,6 +4871,8 @@ PDR     : 13.75</description>
       
       
       
+      
+    
     
     
     
@@ -4566,6 +4900,8 @@ PDR     : 13.75</description>
     
     
     </item>
+    
+    
     
     
     
@@ -4671,7 +5007,11 @@ PDR     : 13.75</description>
       
       
       
+      
+      
       <title>BIAF | D2 | 2026-12-01</title>
+      
+      
       
       
       
@@ -4777,7 +5117,11 @@ PDR     : 13.75</description>
       
       
       
+      
+      
       <guid isPermaLink="false">BIAF_D2_2026-12-01</guid>
+      
+      
       
       
       
@@ -4887,6 +5231,8 @@ PDR     : 1.55</description>
       
       
       
+      
+      
       <pubDate>Mon, 30 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -4914,6 +5260,8 @@ PDR     : 1.55</description>
       
       
       
+      
+    
     
     
     
@@ -4941,6 +5289,8 @@ PDR     : 1.55</description>
     
     
     </item>
+    
+    
     
     
     
@@ -5046,7 +5396,11 @@ PDR     : 1.55</description>
       
       
       
+      
+      
       <title>GLAS | D2 | 2026-12-01</title>
+      
+      
       
       
       
@@ -5152,7 +5506,11 @@ PDR     : 1.55</description>
       
       
       
+      
+      
       <guid isPermaLink="false">GLAS_D2_2026-12-01</guid>
+      
+      
       
       
       
@@ -5262,6 +5620,8 @@ PDR     : 1.03</description>
       
       
       
+      
+      
       <pubDate>Mon, 30 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -5289,6 +5649,8 @@ PDR     : 1.03</description>
       
       
       
+      
+    
     
     
     
@@ -5316,6 +5678,8 @@ PDR     : 1.03</description>
     
     
     </item>
+    
+    
     
     
     
@@ -5421,7 +5785,11 @@ PDR     : 1.03</description>
       
       
       
+      
+      
       <title>OMH | D2 | 2026-12-01</title>
+      
+      
       
       
       
@@ -5527,7 +5895,11 @@ PDR     : 1.03</description>
       
       
       
+      
+      
       <guid isPermaLink="false">OMH_D2_2026-12-01</guid>
+      
+      
       
       
       
@@ -5637,6 +6009,8 @@ PDR     : 10.23</description>
       
       
       
+      
+      
       <pubDate>Mon, 30 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -5664,6 +6038,8 @@ PDR     : 10.23</description>
       
       
       
+      
+    
     
     
     
@@ -5743,7 +6119,11 @@ PDR     : 10.23</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -5861,6 +6241,8 @@ PDR     : 10.23</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/DDC</link>
       
       
@@ -5920,7 +6302,11 @@ PDR     : 10.23</description>
       
       
       
+      
+      
       <guid isPermaLink="false">DDC_D2_2026-11-30</guid>
+      
+      
       
       
       
@@ -6042,6 +6428,8 @@ PDR     : 0.67</description>
       
       
       
+      
+      
       <pubDate>Sun, 29 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -6072,6 +6460,8 @@ PDR     : 0.67</description>
       
       
       
+      
+    
     
     
     
@@ -6102,6 +6492,8 @@ PDR     : 0.67</description>
     
     
     </item>
+    
+    
     
     
     
@@ -6219,7 +6611,11 @@ PDR     : 0.67</description>
       
       
       
+      
+      
       <title>APUS | D2 | 2026-11-30</title>
+      
+      
       
       
       
@@ -6337,7 +6733,11 @@ PDR     : 0.67</description>
       
       
       
+      
+      
       <guid isPermaLink="false">APUS_D2_2026-11-30</guid>
+      
+      
       
       
       
@@ -6459,6 +6859,8 @@ PDR     : 2.37</description>
       
       
       
+      
+      
       <pubDate>Sun, 29 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -6489,6 +6891,8 @@ PDR     : 2.37</description>
       
       
       
+      
+    
     
     
     
@@ -6519,6 +6923,8 @@ PDR     : 2.37</description>
     
     
     </item>
+    
+    
     
     
     
@@ -6636,7 +7042,11 @@ PDR     : 2.37</description>
       
       
       
+      
+      
       <title>RETO | D3+ | 2026-11-30</title>
+      
+      
       
       
       
@@ -6754,7 +7164,11 @@ PDR     : 2.37</description>
       
       
       
+      
+      
       <guid isPermaLink="false">RETO_D3+_2026-11-30</guid>
+      
+      
       
       
       
@@ -6876,6 +7290,8 @@ PDR     : 16.43</description>
       
       
       
+      
+      
       <pubDate>Sun, 29 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -6906,6 +7322,8 @@ PDR     : 16.43</description>
       
       
       
+      
+    
     
     
     
@@ -6994,7 +7412,11 @@ PDR     : 16.43</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -7124,6 +7546,8 @@ PDR     : 16.43</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/KIDZ</link>
       
       
@@ -7189,7 +7613,11 @@ PDR     : 16.43</description>
       
       
       
+      
+      
       <guid isPermaLink="false">KIDZ_D2_2026-11-27</guid>
+      
+      
       
       
       
@@ -7323,6 +7751,8 @@ PDR     : 0.67</description>
       
       
       
+      
+      
       <pubDate>Thu, 26 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -7356,6 +7786,8 @@ PDR     : 0.67</description>
       
       
       
+      
+    
     
     
     
@@ -7389,6 +7821,8 @@ PDR     : 0.67</description>
     
     
     </item>
+    
+    
     
     
     
@@ -7518,7 +7952,11 @@ PDR     : 0.67</description>
       
       
       
+      
+      
       <title>DCX | D2 | 2026-11-27</title>
+      
+      
       
       
       
@@ -7648,7 +8086,11 @@ PDR     : 0.67</description>
       
       
       
+      
+      
       <guid isPermaLink="false">DCX_D2_2026-11-27</guid>
+      
+      
       
       
       
@@ -7782,6 +8224,8 @@ PDR     : 1.05</description>
       
       
       
+      
+      
       <pubDate>Thu, 26 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -7815,6 +8259,8 @@ PDR     : 1.05</description>
       
       
       
+      
+    
     
     
     
@@ -7912,7 +8358,11 @@ PDR     : 1.05</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -8054,6 +8504,8 @@ PDR     : 1.05</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/BGLC</link>
       
       
@@ -8125,7 +8577,11 @@ PDR     : 1.05</description>
       
       
       
+      
+      
       <guid isPermaLink="false">BGLC_D2_2026-11-25</guid>
+      
+      
       
       
       
@@ -8271,6 +8727,8 @@ PDR     : 1.04</description>
       
       
       
+      
+      
       <pubDate>Tue, 24 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -8307,6 +8765,8 @@ PDR     : 1.04</description>
       
       
       
+      
+    
     
     
     
@@ -8343,6 +8803,8 @@ PDR     : 1.04</description>
     
     
     </item>
+    
+    
     
     
     
@@ -8484,7 +8946,11 @@ PDR     : 1.04</description>
       
       
       
+      
+      
       <title>ALGS | D2 EG | 2026-11-25</title>
+      
+      
       
       
       
@@ -8626,7 +9092,11 @@ PDR     : 1.04</description>
       
       
       
+      
+      
       <guid isPermaLink="false">ALGS_D2 EG_2026-11-25</guid>
+      
+      
       
       
       
@@ -8772,6 +9242,8 @@ PDR     : 1.75</description>
       
       
       
+      
+      
       <pubDate>Tue, 24 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -8808,6 +9280,8 @@ PDR     : 1.75</description>
       
       
       
+      
+    
     
     
     
@@ -8914,7 +9388,11 @@ PDR     : 1.75</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -9068,6 +9546,8 @@ PDR     : 1.75</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/LVWR</link>
       
       
@@ -9145,7 +9625,11 @@ PDR     : 1.75</description>
       
       
       
+      
+      
       <guid isPermaLink="false">LVWR_D2_2026-11-24</guid>
+      
+      
       
       
       
@@ -9303,6 +9787,8 @@ PDR     : 1.11</description>
       
       
       
+      
+      
       <pubDate>Mon, 23 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -9342,6 +9828,8 @@ PDR     : 1.11</description>
       
       
       
+      
+    
     
     
     
@@ -9381,6 +9869,8 @@ PDR     : 1.11</description>
     
     
     </item>
+    
+    
     
     
     
@@ -9534,7 +10024,11 @@ PDR     : 1.11</description>
       
       
       
+      
+      
       <title>BENF | D2 | 2026-11-24</title>
+      
+      
       
       
       
@@ -9688,7 +10182,11 @@ PDR     : 1.11</description>
       
       
       
+      
+      
       <guid isPermaLink="false">BENF_D2_2026-11-24</guid>
+      
+      
       
       
       
@@ -9846,6 +10344,8 @@ PDR     : 0.53</description>
       
       
       
+      
+      
       <pubDate>Mon, 23 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -9885,6 +10385,8 @@ PDR     : 0.53</description>
       
       
       
+      
+    
     
     
     
@@ -9924,6 +10426,8 @@ PDR     : 0.53</description>
     
     
     </item>
+    
+    
     
     
     
@@ -10077,7 +10581,11 @@ PDR     : 0.53</description>
       
       
       
+      
+      
       <title>AKAN | D2 | 2026-11-24</title>
+      
+      
       
       
       
@@ -10231,7 +10739,11 @@ PDR     : 0.53</description>
       
       
       
+      
+      
       <guid isPermaLink="false">AKAN_D2_2026-11-24</guid>
+      
+      
       
       
       
@@ -10389,6 +10901,8 @@ PDR     : 3.53</description>
       
       
       
+      
+      
       <pubDate>Mon, 23 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -10428,6 +10942,8 @@ PDR     : 3.53</description>
       
       
       
+      
+    
     
     
     
@@ -10467,6 +10983,8 @@ PDR     : 3.53</description>
     
     
     </item>
+    
+    
     
     
     
@@ -10620,7 +11138,11 @@ PDR     : 3.53</description>
       
       
       
+      
+      
       <title>JAGX | D2 | 2026-11-24</title>
+      
+      
       
       
       
@@ -10774,7 +11296,11 @@ PDR     : 3.53</description>
       
       
       
+      
+      
       <guid isPermaLink="false">JAGX_D2_2026-11-24</guid>
+      
+      
       
       
       
@@ -10932,6 +11458,8 @@ PDR     : 8.10</description>
       
       
       
+      
+      
       <pubDate>Mon, 23 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -10971,6 +11499,8 @@ PDR     : 8.10</description>
       
       
       
+      
+    
     
     
     
@@ -11086,7 +11616,11 @@ PDR     : 8.10</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -11252,6 +11786,8 @@ PDR     : 8.10</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/BNAI</link>
       
       
@@ -11335,7 +11871,11 @@ PDR     : 8.10</description>
       
       
       
+      
+      
       <guid isPermaLink="false">BNAI_D2_2026-11-23</guid>
+      
+      
       
       
       
@@ -11505,6 +12045,8 @@ PDR     : 4.63</description>
       
       
       
+      
+      
       <pubDate>Sun, 22 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -11547,6 +12089,8 @@ PDR     : 4.63</description>
       
       
       
+      
+    
     
     
     
@@ -11589,6 +12133,8 @@ PDR     : 4.63</description>
     
     
     </item>
+    
+    
     
     
     
@@ -11754,7 +12300,11 @@ PDR     : 4.63</description>
       
       
       
+      
+      
       <title>SCAG | D2 | 2026-11-23</title>
+      
+      
       
       
       
@@ -11920,7 +12470,11 @@ PDR     : 4.63</description>
       
       
       
+      
+      
       <guid isPermaLink="false">SCAG_D2_2026-11-23</guid>
+      
+      
       
       
       
@@ -12090,6 +12644,8 @@ PDR     : 0.86</description>
       
       
       
+      
+      
       <pubDate>Sun, 22 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -12132,6 +12688,8 @@ PDR     : 0.86</description>
       
       
       
+      
+    
     
     
     
@@ -12174,6 +12732,8 @@ PDR     : 0.86</description>
     
     
     </item>
+    
+    
     
     
     
@@ -12339,7 +12899,11 @@ PDR     : 0.86</description>
       
       
       
+      
+      
       <title>OTLY | D2 | 2026-11-23</title>
+      
+      
       
       
       
@@ -12505,7 +13069,11 @@ PDR     : 0.86</description>
       
       
       
+      
+      
       <guid isPermaLink="false">OTLY_D2_2026-11-23</guid>
+      
+      
       
       
       
@@ -12675,6 +13243,8 @@ PDR     : 7.94</description>
       
       
       
+      
+      
       <pubDate>Sun, 22 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -12717,6 +13287,8 @@ PDR     : 7.94</description>
       
       
       
+      
+    
     
     
     
@@ -12841,7 +13413,11 @@ PDR     : 7.94</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -13019,6 +13595,8 @@ PDR     : 7.94</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/LVWR</link>
       
       
@@ -13108,7 +13686,11 @@ PDR     : 7.94</description>
       
       
       
+      
+      
       <guid isPermaLink="false">LVWR_D3+_2026-11-20</guid>
+      
+      
       
       
       
@@ -13290,6 +13872,8 @@ PDR     : 0.47</description>
       
       
       
+      
+      
       <pubDate>Thu, 19 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -13335,6 +13919,8 @@ PDR     : 0.47</description>
       
       
       
+      
+    
     
     
     
@@ -13380,6 +13966,8 @@ PDR     : 0.47</description>
     
     
     </item>
+    
+    
     
     
     
@@ -13557,7 +14145,11 @@ PDR     : 0.47</description>
       
       
       
+      
+      
       <title>MSS | D2 EG | 2026-11-20</title>
+      
+      
       
       
       
@@ -13735,7 +14327,11 @@ PDR     : 0.47</description>
       
       
       
+      
+      
       <guid isPermaLink="false">MSS_D2 EG_2026-11-20</guid>
+      
+      
       
       
       
@@ -13917,6 +14513,8 @@ PDR     : 0.94</description>
       
       
       
+      
+      
       <pubDate>Thu, 19 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -13962,6 +14560,8 @@ PDR     : 0.94</description>
       
       
       
+      
+    
     
     
     
@@ -14095,7 +14695,11 @@ PDR     : 0.94</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -14285,6 +14889,8 @@ PDR     : 0.94</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/SKYA</link>
       
       
@@ -14380,7 +14986,11 @@ PDR     : 0.94</description>
       
       
       
+      
+      
       <guid isPermaLink="false">SKYA_D2_2026-11-18</guid>
+      
+      
       
       
       
@@ -14574,6 +15184,8 @@ PDR     : 2.27</description>
       
       
       
+      
+      
       <pubDate>Tue, 17 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -14622,6 +15234,8 @@ PDR     : 2.27</description>
       
       
       
+      
+    
     
     
     
@@ -14670,6 +15284,8 @@ PDR     : 2.27</description>
     
     
     </item>
+    
+    
     
     
     
@@ -14859,7 +15475,11 @@ PDR     : 2.27</description>
       
       
       
+      
+      
       <title>AKAN | D2 | 2026-11-18</title>
+      
+      
       
       
       
@@ -15049,7 +15669,11 @@ PDR     : 2.27</description>
       
       
       
+      
+      
       <guid isPermaLink="false">AKAN_D2_2026-11-18</guid>
+      
+      
       
       
       
@@ -15243,6 +15867,8 @@ PDR     : 2.35</description>
       
       
       
+      
+      
       <pubDate>Tue, 17 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -15291,6 +15917,8 @@ PDR     : 2.35</description>
       
       
       
+      
+    
     
     
     
@@ -15433,7 +16061,11 @@ PDR     : 2.35</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -15635,6 +16267,8 @@ PDR     : 2.35</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/AKAN</link>
       
       
@@ -15736,7 +16370,11 @@ PDR     : 2.35</description>
       
       
       
+      
+      
       <guid isPermaLink="false">AKAN_D2_2026-11-13</guid>
+      
+      
       
       
       
@@ -15942,6 +16580,8 @@ PDR     : 0.98</description>
       
       
       
+      
+      
       <pubDate>Thu, 12 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -15993,6 +16633,8 @@ PDR     : 0.98</description>
       
       
       
+      
+    
     
     
     
@@ -16044,6 +16686,8 @@ PDR     : 0.98</description>
     
     
     </item>
+    
+    
     
     
     
@@ -16245,7 +16889,11 @@ PDR     : 0.98</description>
       
       
       
+      
+      
       <title>SLSN | D2 | 2026-11-13</title>
+      
+      
       
       
       
@@ -16447,7 +17095,11 @@ PDR     : 0.98</description>
       
       
       
+      
+      
       <guid isPermaLink="false">SLSN_D2_2026-11-13</guid>
+      
+      
       
       
       
@@ -16653,6 +17305,8 @@ PDR     : 0.84</description>
       
       
       
+      
+      
       <pubDate>Thu, 12 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -16704,6 +17358,8 @@ PDR     : 0.84</description>
       
       
       
+      
+    
     
     
     
@@ -16755,6 +17411,8 @@ PDR     : 0.84</description>
     
     
     </item>
+    
+    
     
     
     
@@ -16956,7 +17614,11 @@ PDR     : 0.84</description>
       
       
       
+      
+      
       <title>FRMI | D3+ | 2026-11-13</title>
+      
+      
       
       
       
@@ -17158,7 +17820,11 @@ PDR     : 0.84</description>
       
       
       
+      
+      
       <guid isPermaLink="false">FRMI_D3+_2026-11-13</guid>
+      
+      
       
       
       
@@ -17364,6 +18030,8 @@ PDR     : 1.15</description>
       
       
       
+      
+      
       <pubDate>Thu, 12 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -17415,6 +18083,8 @@ PDR     : 1.15</description>
       
       
       
+      
+    
     
     
     
@@ -17466,6 +18136,8 @@ PDR     : 1.15</description>
     
     
     </item>
+    
+    
     
     
     
@@ -17667,7 +18339,11 @@ PDR     : 1.15</description>
       
       
       
+      
+      
       <title>FCUV | D2 EG | 2026-11-13</title>
+      
+      
       
       
       
@@ -17869,7 +18545,11 @@ PDR     : 1.15</description>
       
       
       
+      
+      
       <guid isPermaLink="false">FCUV_D2 EG_2026-11-13</guid>
+      
+      
       
       
       
@@ -18075,6 +18755,8 @@ PDR     : 3.29</description>
       
       
       
+      
+      
       <pubDate>Thu, 12 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -18126,6 +18808,8 @@ PDR     : 3.29</description>
       
       
       
+      
+    
     
     
     
@@ -18177,6 +18861,8 @@ PDR     : 3.29</description>
     
     
     </item>
+    
+    
     
     
     
@@ -18378,7 +19064,11 @@ PDR     : 3.29</description>
       
       
       
+      
+      
       <title>ONFO | D2 EG | 2026-11-13</title>
+      
+      
       
       
       
@@ -18580,7 +19270,11 @@ PDR     : 3.29</description>
       
       
       
+      
+      
       <guid isPermaLink="false">ONFO_D2 EG_2026-11-13</guid>
+      
+      
       
       
       
@@ -18786,6 +19480,8 @@ PDR     : 0.66</description>
       
       
       
+      
+      
       <pubDate>Thu, 12 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -18837,6 +19533,8 @@ PDR     : 0.66</description>
       
       
       
+      
+    
     
     
     
@@ -18988,7 +19686,11 @@ PDR     : 0.66</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -19202,6 +19904,8 @@ PDR     : 0.66</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/GP</link>
       
       
@@ -19309,7 +20013,11 @@ PDR     : 0.66</description>
       
       
       
+      
+      
       <guid isPermaLink="false">GP_D2_2026-11-12</guid>
+      
+      
       
       
       
@@ -19527,6 +20235,8 @@ PDR     : 1.02</description>
       
       
       
+      
+      
       <pubDate>Wed, 11 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -19581,6 +20291,8 @@ PDR     : 1.02</description>
       
       
       
+      
+    
     
     
     
@@ -19635,6 +20347,8 @@ PDR     : 1.02</description>
     
     
     </item>
+    
+    
     
     
     
@@ -19848,7 +20562,11 @@ PDR     : 1.02</description>
       
       
       
+      
+      
       <title>AIMD | Big D2+ | 2026-11-12</title>
+      
+      
       
       
       
@@ -20062,7 +20780,11 @@ PDR     : 1.02</description>
       
       
       
+      
+      
       <guid isPermaLink="false">AIMD_Big D2+_2026-11-12</guid>
+      
+      
       
       
       
@@ -20280,6 +21002,8 @@ PDR     : 1.52</description>
       
       
       
+      
+      
       <pubDate>Wed, 11 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -20334,6 +21058,8 @@ PDR     : 1.52</description>
       
       
       
+      
+    
     
     
     
@@ -20388,6 +21114,8 @@ PDR     : 1.52</description>
     
     
     </item>
+    
+    
     
     
     
@@ -20601,7 +21329,11 @@ PDR     : 1.52</description>
       
       
       
+      
+      
       <title>ADXN | D2 EG | 2026-11-12</title>
+      
+      
       
       
       
@@ -20815,7 +21547,11 @@ PDR     : 1.52</description>
       
       
       
+      
+      
       <guid isPermaLink="false">ADXN_D2 EG_2026-11-12</guid>
+      
+      
       
       
       
@@ -21033,6 +21769,8 @@ PDR     : 2.21</description>
       
       
       
+      
+      
       <pubDate>Wed, 11 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -21087,6 +21825,8 @@ PDR     : 2.21</description>
       
       
       
+      
+    
     
     
     
@@ -21247,7 +21987,11 @@ PDR     : 2.21</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -21473,6 +22217,8 @@ PDR     : 2.21</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/NXXT</link>
       
       
@@ -21586,7 +22332,11 @@ PDR     : 2.21</description>
       
       
       
+      
+      
       <guid isPermaLink="false">NXXT_Big D2+_2026-11-11</guid>
+      
+      
       
       
       
@@ -21816,6 +22566,8 @@ PDR     : 3.54</description>
       
       
       
+      
+      
       <pubDate>Tue, 10 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -21873,6 +22625,8 @@ PDR     : 3.54</description>
       
       
       
+      
+    
     
     
     
@@ -22042,7 +22796,11 @@ PDR     : 3.54</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -22280,6 +23038,8 @@ PDR     : 3.54</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/SMX</link>
       
       
@@ -22399,7 +23159,11 @@ PDR     : 3.54</description>
       
       
       
+      
+      
       <guid isPermaLink="false">SMX_D2 EG_2026-11-10</guid>
+      
+      
       
       
       
@@ -22641,6 +23405,8 @@ PDR     : 9.67</description>
       
       
       
+      
+      
       <pubDate>Mon, 09 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -22701,6 +23467,8 @@ PDR     : 9.67</description>
       
       
       
+      
+    
     
     
     
@@ -22879,7 +23647,11 @@ PDR     : 9.67</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -23129,6 +23901,8 @@ PDR     : 9.67</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/WCT</link>
       
       
@@ -23254,7 +24028,11 @@ PDR     : 9.67</description>
       
       
       
+      
+      
       <guid isPermaLink="false">WCT_D2 EG_2026-11-09</guid>
+      
+      
       
       
       
@@ -23508,6 +24286,8 @@ PDR     : 4.71</description>
       
       
       
+      
+      
       <pubDate>Sun, 08 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -23571,6 +24351,8 @@ PDR     : 4.71</description>
       
       
       
+      
+    
     
     
     
@@ -23758,7 +24540,11 @@ PDR     : 4.71</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -24020,6 +24806,8 @@ PDR     : 4.71</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/STAK</link>
       
       
@@ -24151,7 +24939,11 @@ PDR     : 4.71</description>
       
       
       
+      
+      
       <guid isPermaLink="false">STAK_D2_2026-11-06</guid>
+      
+      
       
       
       
@@ -24417,6 +25209,8 @@ PDR     : 1.46</description>
       
       
       
+      
+      
       <pubDate>Thu, 05 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -24483,6 +25277,8 @@ PDR     : 1.46</description>
       
       
       
+      
+    
     
     
     
@@ -24679,7 +25475,11 @@ PDR     : 1.46</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -24953,6 +25753,8 @@ PDR     : 1.46</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/AEHL</link>
       
       
@@ -25090,7 +25892,11 @@ PDR     : 1.46</description>
       
       
       
+      
+      
       <guid isPermaLink="false">AEHL_D2_2026-11-05</guid>
+      
+      
       
       
       
@@ -25368,6 +26174,8 @@ PDR     : 9.39</description>
       
       
       
+      
+      
       <pubDate>Wed, 04 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -25437,6 +26245,8 @@ PDR     : 9.39</description>
       
       
       
+      
+    
     
     
     
@@ -25642,7 +26452,11 @@ PDR     : 9.39</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -25928,6 +26742,8 @@ PDR     : 9.39</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/OMH</link>
       
       
@@ -26071,7 +26887,11 @@ PDR     : 9.39</description>
       
       
       
+      
+      
       <guid isPermaLink="false">OMH_Big D2_2026-11-04</guid>
+      
+      
       
       
       
@@ -26361,6 +27181,8 @@ PDR     : 15.31</description>
       
       
       
+      
+      
       <pubDate>Tue, 03 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -26433,6 +27255,8 @@ PDR     : 15.31</description>
       
       
       
+      
+    
     
     
     
@@ -26505,6 +27329,8 @@ PDR     : 15.31</description>
     
     
     </item>
+    
+    
     
     
     
@@ -26790,7 +27616,11 @@ PDR     : 15.31</description>
       
       
       
+      
+      
       <title>OMH | Big D2+ | 2026-11-04</title>
+      
+      
       
       
       
@@ -27076,7 +27906,11 @@ PDR     : 15.31</description>
       
       
       
+      
+      
       <guid isPermaLink="false">OMH_Big D2+_2026-11-04</guid>
+      
+      
       
       
       
@@ -27366,6 +28200,8 @@ PDR     : 15.31</description>
       
       
       
+      
+      
       <pubDate>Tue, 03 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -27438,6 +28274,8 @@ PDR     : 15.31</description>
       
       
       
+      
+    
     
     
     
@@ -27652,7 +28490,11 @@ PDR     : 15.31</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -27950,6 +28792,8 @@ PDR     : 15.31</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/CHSN</link>
       
       
@@ -28099,7 +28943,11 @@ PDR     : 15.31</description>
       
       
       
+      
+      
       <guid isPermaLink="false">CHSN_Big D2_2026-11-03</guid>
+      
+      
       
       
       
@@ -28401,6 +29249,8 @@ PDR     : 3.11</description>
       
       
       
+      
+      
       <pubDate>Mon, 02 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -28476,6 +29326,8 @@ PDR     : 3.11</description>
       
       
       
+      
+    
     
     
     
@@ -28551,6 +29403,8 @@ PDR     : 3.11</description>
     
     
     </item>
+    
+    
     
     
     
@@ -28848,7 +29702,11 @@ PDR     : 3.11</description>
       
       
       
+      
+      
       <title>CHSN | Big D2+ | 2026-11-03</title>
+      
+      
       
       
       
@@ -29146,7 +30004,11 @@ PDR     : 3.11</description>
       
       
       
+      
+      
       <guid isPermaLink="false">CHSN_Big D2+_2026-11-03</guid>
+      
+      
       
       
       
@@ -29448,6 +30310,8 @@ PDR     : 3.11</description>
       
       
       
+      
+      
       <pubDate>Mon, 02 Nov 2026 23:00:00 -0000</pubDate>
       
       
@@ -29523,6 +30387,8 @@ PDR     : 3.11</description>
       
       
       
+      
+    
     
     
     
@@ -29746,7 +30612,11 @@ PDR     : 3.11</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -30056,6 +30926,8 @@ PDR     : 3.11</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/ONEG</link>
       
       
@@ -30211,7 +31083,11 @@ PDR     : 3.11</description>
       
       
       
+      
+      
       <guid isPermaLink="false">ONEG_D2_2026-10-30</guid>
+      
+      
       
       
       
@@ -30525,6 +31401,8 @@ PDR     : 0.93</description>
       
       
       
+      
+      
       <pubDate>Thu, 29 Oct 2026 23:00:00 -0000</pubDate>
       
       
@@ -30603,6 +31481,8 @@ PDR     : 0.93</description>
       
       
       
+      
+    
     
     
     
@@ -30835,7 +31715,11 @@ PDR     : 0.93</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -31157,6 +32041,8 @@ PDR     : 0.93</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/PCLA</link>
       
       
@@ -31318,7 +32204,11 @@ PDR     : 0.93</description>
       
       
       
+      
+      
       <guid isPermaLink="false">PCLA_D2_2026-10-29</guid>
+      
+      
       
       
       
@@ -31644,6 +32534,8 @@ PDR     : 4.85</description>
       
       
       
+      
+      
       <pubDate>Wed, 28 Oct 2026 23:00:00 -0000</pubDate>
       
       
@@ -31725,6 +32617,8 @@ PDR     : 4.85</description>
       
       
       
+      
+    
     
     
     
@@ -31966,7 +32860,11 @@ PDR     : 4.85</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -32300,6 +33198,8 @@ PDR     : 4.85</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/AIOK</link>
       
       
@@ -32467,7 +33367,11 @@ PDR     : 4.85</description>
       
       
       
+      
+      
       <guid isPermaLink="false">AIOK_D2_2026-10-28</guid>
+      
+      
       
       
       
@@ -32805,6 +33709,8 @@ PDR     : 15.12</description>
       
       
       
+      
+      
       <pubDate>Tue, 27 Oct 2026 23:00:00 -0000</pubDate>
       
       
@@ -32889,6 +33795,8 @@ PDR     : 15.12</description>
       
       
       
+      
+    
     
     
     
@@ -32973,6 +33881,8 @@ PDR     : 15.12</description>
     
     
     </item>
+    
+    
     
     
     
@@ -33306,7 +34216,11 @@ PDR     : 15.12</description>
       
       
       
+      
+      
       <title>AIOK | D3+ | 2026-10-28</title>
+      
+      
       
       
       
@@ -33640,7 +34554,11 @@ PDR     : 15.12</description>
       
       
       
+      
+      
       <guid isPermaLink="false">AIOK_D3+_2026-10-28</guid>
+      
+      
       
       
       
@@ -33978,6 +34896,8 @@ PDR     : 15.12</description>
       
       
       
+      
+      
       <pubDate>Tue, 27 Oct 2026 23:00:00 -0000</pubDate>
       
       
@@ -34062,6 +34982,8 @@ PDR     : 15.12</description>
       
       
       
+      
+    
     
     
     
@@ -34312,7 +35234,11 @@ PDR     : 15.12</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -34658,6 +35584,8 @@ PDR     : 15.12</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/AZTR</link>
       
       
@@ -34831,7 +35759,11 @@ PDR     : 15.12</description>
       
       
       
+      
+      
       <guid isPermaLink="false">AZTR_D2 EG_2026-10-26</guid>
+      
+      
       
       
       
@@ -35181,6 +36113,8 @@ PDR     : 1.23</description>
       
       
       
+      
+      
       <pubDate>Sun, 25 Oct 2026 23:00:00 -0000</pubDate>
       
       
@@ -35268,6 +36202,8 @@ PDR     : 1.23</description>
       
       
       
+      
+    
     
     
     
@@ -35527,7 +36463,11 @@ PDR     : 1.23</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -35885,6 +36825,8 @@ PDR     : 1.23</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/AIOK</link>
       
       
@@ -36064,7 +37006,11 @@ PDR     : 1.23</description>
       
       
       
+      
+      
       <guid isPermaLink="false">AIOK_Big D2_2026-10-23</guid>
+      
+      
       
       
       
@@ -36426,6 +37372,8 @@ PDR     : 10.19</description>
       
       
       
+      
+      
       <pubDate>Thu, 22 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -36516,6 +37464,8 @@ PDR     : 10.19</description>
       
       
       
+      
+    
     
     
     
@@ -36606,6 +37556,8 @@ PDR     : 10.19</description>
     
     
     </item>
+    
+    
     
     
     
@@ -36963,7 +37915,11 @@ PDR     : 10.19</description>
       
       
       
+      
+      
       <title>CLRO | D2 EG | 2026-10-23</title>
+      
+      
       
       
       
@@ -37321,7 +38277,11 @@ PDR     : 10.19</description>
       
       
       
+      
+      
       <guid isPermaLink="false">CLRO_D2 EG_2026-10-23</guid>
+      
+      
       
       
       
@@ -37683,6 +38643,8 @@ PDR     : 2.72</description>
       
       
       
+      
+      
       <pubDate>Thu, 22 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -37773,6 +38735,8 @@ PDR     : 2.72</description>
       
       
       
+      
+    
     
     
     
@@ -38041,7 +39005,11 @@ PDR     : 2.72</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -38411,6 +39379,8 @@ PDR     : 2.72</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/POM</link>
       
       
@@ -38596,7 +39566,11 @@ PDR     : 2.72</description>
       
       
       
+      
+      
       <guid isPermaLink="false">POM_Big D2_2026-10-21</guid>
+      
+      
       
       
       
@@ -38970,6 +39944,8 @@ PDR     : 2.32</description>
       
       
       
+      
+      
       <pubDate>Tue, 20 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -39063,6 +40039,8 @@ PDR     : 2.32</description>
       
       
       
+      
+    
     
     
     
@@ -39156,6 +40134,8 @@ PDR     : 2.32</description>
     
     
     </item>
+    
+    
     
     
     
@@ -39525,7 +40505,11 @@ PDR     : 2.32</description>
       
       
       
+      
+      
       <title>POM | Big D2+ | 2026-10-21</title>
+      
+      
       
       
       
@@ -39895,7 +40879,11 @@ PDR     : 2.32</description>
       
       
       
+      
+      
       <guid isPermaLink="false">POM_Big D2+_2026-10-21</guid>
+      
+      
       
       
       
@@ -40269,6 +41257,8 @@ PDR     : 2.32</description>
       
       
       
+      
+      
       <pubDate>Tue, 20 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -40362,6 +41352,8 @@ PDR     : 2.32</description>
       
       
       
+      
+    
     
     
     
@@ -40639,7 +41631,11 @@ PDR     : 2.32</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -41021,6 +42017,8 @@ PDR     : 2.32</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/SAIQ</link>
       
       
@@ -41212,7 +42210,11 @@ PDR     : 2.32</description>
       
       
       
+      
+      
       <guid isPermaLink="false">SAIQ_D2_2026-10-20</guid>
+      
+      
       
       
       
@@ -41598,6 +42600,8 @@ PDR     : 2.37</description>
       
       
       
+      
+      
       <pubDate>Mon, 19 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -41694,6 +42698,8 @@ PDR     : 2.37</description>
       
       
       
+      
+    
     
     
     
@@ -41980,7 +42986,11 @@ PDR     : 2.37</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -42374,6 +43384,8 @@ PDR     : 2.37</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/XLAB</link>
       
       
@@ -42571,7 +43583,11 @@ PDR     : 2.37</description>
       
       
       
+      
+      
       <guid isPermaLink="false">XLAB_D3+_2026-10-16</guid>
+      
+      
       
       
       
@@ -42969,6 +43985,8 @@ PDR     : 2.09</description>
       
       
       
+      
+      
       <pubDate>Thu, 15 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -43068,6 +44086,8 @@ PDR     : 2.09</description>
       
       
       
+      
+    
     
     
     
@@ -43363,7 +44383,11 @@ PDR     : 2.09</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -43769,6 +44793,8 @@ PDR     : 2.09</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/TCRT</link>
       
       
@@ -43972,7 +44998,11 @@ PDR     : 2.09</description>
       
       
       
+      
+      
       <guid isPermaLink="false">TCRT_Big D2_2026-10-13</guid>
+      
+      
       
       
       
@@ -44382,6 +45412,8 @@ PDR     : 2.82</description>
       
       
       
+      
+      
       <pubDate>Mon, 12 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -44484,6 +45516,8 @@ PDR     : 2.82</description>
       
       
       
+      
+    
     
     
     
@@ -44586,6 +45620,8 @@ PDR     : 2.82</description>
     
     
     </item>
+    
+    
     
     
     
@@ -44991,7 +46027,11 @@ PDR     : 2.82</description>
       
       
       
+      
+      
       <title>TCRT | Big D2+ | 2026-10-13</title>
+      
+      
       
       
       
@@ -45397,7 +46437,11 @@ PDR     : 2.82</description>
       
       
       
+      
+      
       <guid isPermaLink="false">TCRT_Big D2+_2026-10-13</guid>
+      
+      
       
       
       
@@ -45807,6 +46851,8 @@ PDR     : 2.82</description>
       
       
       
+      
+      
       <pubDate>Mon, 12 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -45909,6 +46955,8 @@ PDR     : 2.82</description>
       
       
       
+      
+    
     
     
     
@@ -46011,6 +47059,8 @@ PDR     : 2.82</description>
     
     
     </item>
+    
+    
     
     
     
@@ -46416,7 +47466,11 @@ PDR     : 2.82</description>
       
       
       
+      
+      
       <title>JYD | D2 EG | 2026-10-13</title>
+      
+      
       
       
       
@@ -46822,7 +47876,11 @@ PDR     : 2.82</description>
       
       
       
+      
+      
       <guid isPermaLink="false">JYD_D2 EG_2026-10-13</guid>
+      
+      
       
       
       
@@ -47232,6 +48290,8 @@ PDR     : 1.08</description>
       
       
       
+      
+      
       <pubDate>Mon, 12 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -47334,6 +48394,8 @@ PDR     : 1.08</description>
       
       
       
+      
+    
     
     
     
@@ -47436,6 +48498,8 @@ PDR     : 1.08</description>
     
     
     </item>
+    
+    
     
     
     
@@ -47841,7 +48905,11 @@ PDR     : 1.08</description>
       
       
       
+      
+      
       <title>FLYE | D2 EG | 2026-10-13</title>
+      
+      
       
       
       
@@ -48247,7 +49315,11 @@ PDR     : 1.08</description>
       
       
       
+      
+      
       <guid isPermaLink="false">FLYE_D2 EG_2026-10-13</guid>
+      
+      
       
       
       
@@ -48657,6 +49729,8 @@ PDR     : 4.22</description>
       
       
       
+      
+      
       <pubDate>Mon, 12 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -48759,6 +49833,8 @@ PDR     : 4.22</description>
       
       
       
+      
+    
     
     
     
@@ -49063,7 +50139,11 @@ PDR     : 4.22</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -49481,6 +50561,8 @@ PDR     : 4.22</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/WFF</link>
       
       
@@ -49690,7 +50772,11 @@ PDR     : 4.22</description>
       
       
       
+      
+      
       <guid isPermaLink="false">WFF_D3+_2026-10-12</guid>
+      
+      
       
       
       
@@ -50112,6 +51198,8 @@ PDR     : 42.85</description>
       
       
       
+      
+      
       <pubDate>Sun, 11 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -50217,6 +51305,8 @@ PDR     : 42.85</description>
       
       
       
+      
+    
     
     
     
@@ -50322,6 +51412,8 @@ PDR     : 42.85</description>
     
     
     </item>
+    
+    
     
     
     
@@ -50739,7 +51831,11 @@ PDR     : 42.85</description>
       
       
       
+      
+      
       <title>LNKS | D2 EG | 2026-10-12</title>
+      
+      
       
       
       
@@ -51157,7 +52253,11 @@ PDR     : 42.85</description>
       
       
       
+      
+      
       <guid isPermaLink="false">LNKS_D2 EG_2026-10-12</guid>
+      
+      
       
       
       
@@ -51579,6 +52679,8 @@ PDR     : 2.27</description>
       
       
       
+      
+      
       <pubDate>Sun, 11 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -51684,6 +52786,8 @@ PDR     : 2.27</description>
       
       
       
+      
+    
     
     
     
@@ -51997,7 +53101,11 @@ PDR     : 2.27</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -52427,6 +53535,8 @@ PDR     : 2.27</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/ZYBT</link>
       
       
@@ -52642,7 +53752,11 @@ PDR     : 2.27</description>
       
       
       
+      
+      
       <guid isPermaLink="false">ZYBT_D2 EG_2026-10-09</guid>
+      
+      
       
       
       
@@ -53076,6 +54190,8 @@ PDR     : 1.77</description>
       
       
       
+      
+      
       <pubDate>Thu, 08 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -53184,6 +54300,8 @@ PDR     : 1.77</description>
       
       
       
+      
+    
     
     
     
@@ -53292,6 +54410,8 @@ PDR     : 1.77</description>
     
     
     </item>
+    
+    
     
     
     
@@ -53721,7 +54841,11 @@ PDR     : 1.77</description>
       
       
       
+      
+      
       <title>WFF | Big D2 | 2026-10-09</title>
+      
+      
       
       
       
@@ -54151,7 +55275,11 @@ PDR     : 1.77</description>
       
       
       
+      
+      
       <guid isPermaLink="false">WFF_Big D2_2026-10-09</guid>
+      
+      
       
       
       
@@ -54585,6 +55713,8 @@ PDR     : 17.70</description>
       
       
       
+      
+      
       <pubDate>Thu, 08 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -54693,6 +55823,8 @@ PDR     : 17.70</description>
       
       
       
+      
+    
     
     
     
@@ -54801,6 +55933,8 @@ PDR     : 17.70</description>
     
     
     </item>
+    
+    
     
     
     
@@ -55230,7 +56364,11 @@ PDR     : 17.70</description>
       
       
       
+      
+      
       <title>WFF | Big D2+ | 2026-10-09</title>
+      
+      
       
       
       
@@ -55660,7 +56798,11 @@ PDR     : 17.70</description>
       
       
       
+      
+      
       <guid isPermaLink="false">WFF_Big D2+_2026-10-09</guid>
+      
+      
       
       
       
@@ -56094,6 +57236,8 @@ PDR     : 17.70</description>
       
       
       
+      
+      
       <pubDate>Thu, 08 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -56202,6 +57346,8 @@ PDR     : 17.70</description>
       
       
       
+      
+    
     
     
     
@@ -56310,6 +57456,8 @@ PDR     : 17.70</description>
     
     
     </item>
+    
+    
     
     
     
@@ -56739,7 +57887,11 @@ PDR     : 17.70</description>
       
       
       
+      
+      
       <title>JZ | D3+ | 2026-10-09</title>
+      
+      
       
       
       
@@ -57169,7 +58321,11 @@ PDR     : 17.70</description>
       
       
       
+      
+      
       <guid isPermaLink="false">JZ_D3+_2026-10-09</guid>
+      
+      
       
       
       
@@ -57603,6 +58759,8 @@ PDR     : 0.75</description>
       
       
       
+      
+      
       <pubDate>Thu, 08 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -57711,6 +58869,8 @@ PDR     : 0.75</description>
       
       
       
+      
+    
     
     
     
@@ -58033,7 +59193,11 @@ PDR     : 0.75</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -58475,6 +59639,8 @@ PDR     : 0.75</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/JZ</link>
       
       
@@ -58696,7 +59862,11 @@ PDR     : 0.75</description>
       
       
       
+      
+      
       <guid isPermaLink="false">JZ_D2 EG_2026-10-08</guid>
+      
+      
       
       
       
@@ -59142,6 +60312,8 @@ PDR     : 0.61</description>
       
       
       
+      
+      
       <pubDate>Wed, 07 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -59253,6 +60425,8 @@ PDR     : 0.61</description>
       
       
       
+      
+    
     
     
     
@@ -59584,7 +60758,11 @@ PDR     : 0.61</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -60038,6 +61216,8 @@ PDR     : 0.61</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/PFAI</link>
       
       
@@ -60265,7 +61445,11 @@ PDR     : 0.61</description>
       
       
       
+      
+      
       <guid isPermaLink="false">PFAI_D2_2026-10-07</guid>
+      
+      
       
       
       
@@ -60723,6 +61907,8 @@ PDR     : 4.80</description>
       
       
       
+      
+      
       <pubDate>Tue, 06 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -60837,6 +62023,8 @@ PDR     : 4.80</description>
       
       
       
+      
+    
     
     
     
@@ -61177,7 +62365,11 @@ PDR     : 4.80</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -61643,6 +62835,8 @@ PDR     : 4.80</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/PDSB</link>
       
       
@@ -61876,7 +63070,11 @@ PDR     : 4.80</description>
       
       
       
+      
+      
       <guid isPermaLink="false">PDSB_D2_2026-10-05</guid>
+      
+      
       
       
       
@@ -62346,6 +63544,8 @@ PDR     : 0.59</description>
       
       
       
+      
+      
       <pubDate>Sun, 04 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -62463,6 +63663,8 @@ PDR     : 0.59</description>
       
       
       
+      
+    
     
     
     
@@ -62580,6 +63782,8 @@ PDR     : 0.59</description>
     
     
     </item>
+    
+    
     
     
     
@@ -63045,7 +64249,11 @@ PDR     : 0.59</description>
       
       
       
+      
+      
       <title>MI | Big D2 | 2026-10-05</title>
+      
+      
       
       
       
@@ -63511,7 +64719,11 @@ PDR     : 0.59</description>
       
       
       
+      
+      
       <guid isPermaLink="false">MI_Big D2_2026-10-05</guid>
+      
+      
       
       
       
@@ -63981,6 +65193,8 @@ PDR     : 8.40</description>
       
       
       
+      
+      
       <pubDate>Sun, 04 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -64098,6 +65312,8 @@ PDR     : 8.40</description>
       
       
       
+      
+    
     
     
     
@@ -64215,6 +65431,8 @@ PDR     : 8.40</description>
     
     
     </item>
+    
+    
     
     
     
@@ -64680,7 +65898,11 @@ PDR     : 8.40</description>
       
       
       
+      
+      
       <title>MI | Big D2+ | 2026-10-05</title>
+      
+      
       
       
       
@@ -65146,7 +66368,11 @@ PDR     : 8.40</description>
       
       
       
+      
+      
       <guid isPermaLink="false">MI_Big D2+_2026-10-05</guid>
+      
+      
       
       
       
@@ -65616,6 +66842,8 @@ PDR     : 8.40</description>
       
       
       
+      
+      
       <pubDate>Sun, 04 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -65733,6 +66961,8 @@ PDR     : 8.40</description>
       
       
       
+      
+    
     
     
     
@@ -65850,6 +67080,8 @@ PDR     : 8.40</description>
     
     
     </item>
+    
+    
     
     
     
@@ -66315,7 +67547,11 @@ PDR     : 8.40</description>
       
       
       
+      
+      
       <title>QTEX | D3+ | 2026-10-05</title>
+      
+      
       
       
       
@@ -66781,7 +68017,11 @@ PDR     : 8.40</description>
       
       
       
+      
+      
       <guid isPermaLink="false">QTEX_D3+_2026-10-05</guid>
+      
+      
       
       
       
@@ -67251,6 +68491,8 @@ PDR     : 0.46</description>
       
       
       
+      
+      
       <pubDate>Sun, 04 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -67368,6 +68610,8 @@ PDR     : 0.46</description>
       
       
       
+      
+    
     
     
     
@@ -67485,6 +68729,8 @@ PDR     : 0.46</description>
     
     
     </item>
+    
+    
     
     
     
@@ -67950,7 +69196,11 @@ PDR     : 0.46</description>
       
       
       
+      
+      
       <title>SCKT | D3+ | 2026-10-05</title>
+      
+      
       
       
       
@@ -68416,7 +69666,11 @@ PDR     : 0.46</description>
       
       
       
+      
+      
       <guid isPermaLink="false">SCKT_D3+_2026-10-05</guid>
+      
+      
       
       
       
@@ -68886,6 +70140,8 @@ PDR     : 0.43</description>
       
       
       
+      
+      
       <pubDate>Sun, 04 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -69003,6 +70259,8 @@ PDR     : 0.43</description>
       
       
       
+      
+    
     
     
     
@@ -69352,7 +70610,11 @@ PDR     : 0.43</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -69830,6 +71092,8 @@ PDR     : 0.43</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/QTEX</link>
       
       
@@ -70069,7 +71333,11 @@ PDR     : 0.43</description>
       
       
       
+      
+      
       <guid isPermaLink="false">QTEX_D3+_2026-10-02</guid>
+      
+      
       
       
       
@@ -70551,6 +71819,8 @@ PDR     : 0.43</description>
       
       
       
+      
+      
       <pubDate>Thu, 01 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -70671,6 +71941,8 @@ PDR     : 0.43</description>
       
       
       
+      
+    
     
     
     
@@ -70791,6 +72063,8 @@ PDR     : 0.43</description>
     
     
     </item>
+    
+    
     
     
     
@@ -71268,7 +72542,11 @@ PDR     : 0.43</description>
       
       
       
+      
+      
       <title>SDEV | D3+ | 2026-10-02</title>
+      
+      
       
       
       
@@ -71746,7 +73024,11 @@ PDR     : 0.43</description>
       
       
       
+      
+      
       <guid isPermaLink="false">SDEV_D3+_2026-10-02</guid>
+      
+      
       
       
       
@@ -72228,6 +73510,8 @@ PDR     : 2.67</description>
       
       
       
+      
+      
       <pubDate>Thu, 01 Oct 2026 22:00:00 -0000</pubDate>
       
       
@@ -72348,6 +73632,8 @@ PDR     : 2.67</description>
       
       
       
+      
+    
     
     
     
@@ -72706,7 +73992,11 @@ PDR     : 2.67</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -73196,6 +74486,8 @@ PDR     : 2.67</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/TGE</link>
       
       
@@ -73441,7 +74733,11 @@ PDR     : 2.67</description>
       
       
       
+      
+      
       <guid isPermaLink="false">TGE_D2_2026-09-30</guid>
+      
+      
       
       
       
@@ -73935,6 +75231,8 @@ PDR     : 0.91</description>
       
       
       
+      
+      
       <pubDate>Tue, 29 Sep 2026 22:00:00 -0000</pubDate>
       
       
@@ -74058,6 +75356,8 @@ PDR     : 0.91</description>
       
       
       
+      
+    
     
     
     
@@ -74181,6 +75481,8 @@ PDR     : 0.91</description>
     
     
     </item>
+    
+    
     
     
     
@@ -74670,7 +75972,11 @@ PDR     : 0.91</description>
       
       
       
+      
+      
       <title>CMCT | D2 EG | 2026-09-30</title>
+      
+      
       
       
       
@@ -75160,7 +76466,11 @@ PDR     : 0.91</description>
       
       
       
+      
+      
       <guid isPermaLink="false">CMCT_D2 EG_2026-09-30</guid>
+      
+      
       
       
       
@@ -75654,6 +76964,8 @@ PDR     : 2.00</description>
       
       
       
+      
+      
       <pubDate>Tue, 29 Sep 2026 22:00:00 -0000</pubDate>
       
       
@@ -75777,6 +77089,8 @@ PDR     : 2.00</description>
       
       
       
+      
+    
     
     
     
@@ -76144,7 +77458,11 @@ PDR     : 2.00</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -76646,6 +77964,8 @@ PDR     : 2.00</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/SDEV</link>
       
       
@@ -76897,7 +78217,11 @@ PDR     : 2.00</description>
       
       
       
+      
+      
       <guid isPermaLink="false">SDEV_D2_2026-09-29</guid>
+      
+      
       
       
       
@@ -77403,6 +78727,8 @@ PDR     : 2.31</description>
       
       
       
+      
+      
       <pubDate>Mon, 28 Sep 2026 22:00:00 -0000</pubDate>
       
       
@@ -77529,6 +78855,8 @@ PDR     : 2.31</description>
       
       
       
+      
+    
     
     
     
@@ -77905,7 +79233,11 @@ PDR     : 2.31</description>
     
     
     
+    
+    
     <item>
+      
+      
       
       
       
@@ -78419,6 +79751,8 @@ PDR     : 2.31</description>
       
       
       
+      
+      
       <link>https://finance.yahoo.com/quote/KOD</link>
       
       
@@ -78676,7 +80010,11 @@ PDR     : 2.31</description>
       
       
       
+      
+      
       <guid isPermaLink="false">KOD_D2_2026-09-28</guid>
+      
+      
       
       
       
@@ -79194,6 +80532,8 @@ PDR     : 35.28</description>
       
       
       
+      
+      
       <pubDate>Sun, 27 Sep 2026 22:00:00 -0000</pubDate>
       
       
@@ -79323,6 +80663,8 @@ PDR     : 35.28</description>
       
       
       
+      
+    
     
     
     
@@ -79452,6 +80794,8 @@ PDR     : 35.28</description>
     
     
     </item>
+    
+    
     
     
     
@@ -79965,7 +81309,11 @@ PDR     : 35.28</description>
       
       
       
+      
+      
       <title>KNRX | Big D2 | 2026-09-28</title>
+      
+      
       
       
       
@@ -80479,7 +81827,11 @@ PDR     : 35.28</description>
       
       
       
+      
+      
       <guid isPermaLink="false">KNRX_Big D2_2026-09-28</guid>
+      
+      
       
       
       
@@ -80997,6 +82349,8 @@ PDR     : 1.29</description>
       
       
       
+      
+      
       <pubDate>Sun, 27 Sep 2026 22:00:00 -0000</pubDate>
       
       
@@ -81126,6 +82480,8 @@ PDR     : 1.29</description>
       
       
       
+      
+    
     
     
     
@@ -81255,6 +82611,8 @@ PDR     : 1.29</description>
     
     
     </item>
+    
+    
     
     
     
@@ -81768,7 +83126,11 @@ PDR     : 1.29</description>
       
       
       
+      
+      
       <title>KNRX | Big D2+ | 2026-09-28</title>
+      
+      
       
       
       
@@ -82282,7 +83644,11 @@ PDR     : 1.29</description>
       
       
       
+      
+      
       <guid isPermaLink="false">KNRX_Big D2+_2026-09-28</guid>
+      
+      
       
       
       
@@ -82800,6 +84166,8 @@ PDR     : 1.29</description>
       
       
       
+      
+      
       <pubDate>Sun, 27 Sep 2026 22:00:00 -0000</pubDate>
       
       
@@ -82929,6 +84297,8 @@ PDR     : 1.29</description>
       
       
       
+      
+    
     
     
     
@@ -83313,6 +84683,8 @@ PDR     : 1.29</description>
     
     
     
+    
+  
   
   </channel>
 </rss>
